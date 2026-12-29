@@ -1,0 +1,9 @@
+﻿registration,date,first_observed_utc,last_observed_utc,call_sign,inferred_origin,inferred_destination,actual_arrival,FR24_reference,adsb_lol_ODbL
+EP-MDU,2026-02-27,10:04:00,10:22:51,IRB9731,SYZ,IST,unverified,https://www.flightradar24.com/data/flights/b99731,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDU,2026-02-27,12:30:02,13:00:21,IRB9734,IST,MHD,unverified,https://www.flightradar24.com/data/flights/b99734,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDN,2026-02-27,07:42:33,08:36:00,IRB9720,IKA,DXB,unverified,https://www.flightradar24.com/data/flights/b99720,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDN,2026-02-27,09:59:58,10:33:22,IRB9723,DXB,MHD,unverified,https://www.flightradar24.com/data/flights/b99723,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDN,2026-02-27,15:04:18,16:12:57,IRB9722,MHD,DXB,unverified,https://www.flightradar24.com/data/flights/b99722,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDN,2026-02-27,18:45:21,19:14:50,IRB9721,DXB,IKA,unverified,https://www.flightradar24.com/data/flights/b99721,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDS,2026-02-27,10:41:30,11:47:22,IRB9700,IKA,IST,unverified,https://www.flightradar24.com/data/flights/b99700,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0
+EP-MDS,2026-02-27,13:56:17,14:27:48,IRB9701,IST,IKA,unverified,https://www.flightradar24.com/data/flights/b99701,https://github.com/adsblol/globe_history_2026/releases/tag/v2026.02.27-planes-readsb-prod-0

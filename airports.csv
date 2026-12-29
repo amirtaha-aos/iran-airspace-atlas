@@ -1,0 +1,353 @@
+﻿id,name_fa,original_name,city,province,type,iata,icao,latitude,longitude,source
+OIIE,فرودگاه بین‌المللی امام خمینی,Imam Khomeini International Airport,تهران,تهران,large_airport,IKA,OIIE,35.416099548339844,51.152198791503906,https://ourairports.com/countries/IR/
+OIII,فرودگاه مهرآباد,Mehrabad International Airport,تهران,تهران,large_airport,THR,OIII,35.689175,51.314392,https://ourairports.com/countries/IR/
+OISS,فرودگاه شهید دستغیب شیراز,Shiraz Shahid Dastghaib International Airport,شیراز,فارس,large_airport,SYZ,OISS,29.5392,52.589802,https://ourairports.com/countries/IR/
+OIMM,فرودگاه شهید هاشمی‌نژاد مشهد,Mashhad International Airport,مشهد,خراسان رضوی,large_airport,MHD,OIMM,36.234821,59.642949,https://ourairports.com/countries/IR/
+OIFM,فرودگاه شهید بهشتی اصفهان,Isfahan Shahid Beheshti International Airport,اصفهان,اصفهان,large_airport,IFN,OIFM,32.755142,51.883877,https://ourairports.com/countries/IR/
+OITT,فرودگاه شهید مدنی تبریز,Tabriz International Airport,تبریز,آذربایجان شرقی,large_airport,TBZ,OITT,38.1339,46.235001,https://ourairports.com/countries/IR/
+OIKB,فرودگاه بندرعباس,Bandar Abbas International Airport,بندرعباس,هرمزگان,large_airport,BND,OIKB,27.2183,56.3778,https://ourairports.com/countries/IR/
+OIKK,فرودگاه کرمان,Ayatollah Hashemi Rafsanjani International Airport,کرمان,کرمان,large_airport,KER,OIKK,30.271276,56.949692,https://ourairports.com/countries/IR/
+OIAA,فرودگاه آبادان,Abadan Ayatollah Jami International Airport,آبادان,خوزستان,large_airport,ABD,OIAA,30.367887,48.230075,https://ourairports.com/countries/IR/
+OIAW,فرودگاه اهواز,Qasem Soleimani International Airport,اهواز,خوزستان,large_airport,AWZ,OIAW,31.3364,48.763789,https://ourairports.com/countries/IR/
+OIIP,فرودگاه پیام,Payam International Airport,کرج,البرز,large_airport,PYK,OIIP,35.7761,50.826698,https://ourairports.com/countries/IR/
+OIYY,فرودگاه شهید صدوقی یزد,Shahid Sadooghi Airport,یزد,یزد,medium_airport,AZD,OIYY,31.9048995972,54.2765007019,https://ourairports.com/countries/IR/
+OING,فرودگاه گرگان,Gorgan Airport,گرگان,گلستان,medium_airport,GBT,OING,36.909400939899996,54.4012985229,https://ourairports.com/countries/IR/
+OIBK,فرودگاه کیش,Kish International Airport,کیش,هرمزگان,large_airport,KIH,OIBK,26.525427,53.980462,https://ourairports.com/countries/IR/
+OIZH,فرودگاه زاهدان,Zahedan International Airport,زاهدان,سیستان و بلوچستان,large_airport,ZAH,OIZH,29.4757,60.9062,https://ourairports.com/countries/IR/
+OIBB,فرودگاه بوشهر,Bushehr Airport,بوشهر,بوشهر,medium_airport,BUZ,OIBB,28.9447994232,50.8345985413,https://ourairports.com/countries/IR/
+OICC,فرودگاه کرمانشاه,Shahid Ashrafi Esfahani Airport,کرمانشاه,کرمانشاه,medium_airport,KSH,OICC,34.3459014893,47.1581001282,https://ourairports.com/countries/IR/
+OIKR,فرودگاه رفسنجان,Rafsanjan Airport,رفسنجان,کرمان,medium_airport,RJN,OIKR,30.298345,56.048979,https://ourairports.com/countries/IR/
+OIGG,فرودگاه سردار جنگل رشت,Sardar-e-Jangal Airport,رشت,گیلان,medium_airport,RAS,OIGG,37.323333,49.617778,https://ourairports.com/countries/IR/
+OIBA,فرودگاه ابوموسی,Abu Musa Island Airport,ابوموسی,هرمزگان,medium_airport,AEU,OIBA,25.8757,55.033001,https://ourairports.com/countries/IR/
+OIIA,فرودگاه آزادی قزوین,Qazvin Azadi Airport,قزوین,قزوین,small_airport,,,35.952099,50.450802,https://ourairports.com/countries/IR/
+OIMB,فرودگاه بیرجند,Birjand International Airport,بیرجند,خراسان جنوبی,large_airport,XBJ,OIMB,32.896525,59.281258,https://ourairports.com/countries/IR/
+OIKQ,فرودگاه قشم (دیرستان),Qeshm International Airport,قشم (دیرستان),هرمزگان,large_airport,GSM,OIKQ,26.754639,55.902353,https://ourairports.com/countries/IR/
+OITL,فرودگاه اردبیل,Ardabil Airport,اردبیل,اردبیل,medium_airport,ADU,OITL,38.3256988525,48.4244003296,https://ourairports.com/countries/IR/
+OIKM,فرودگاه بم,Bam Airport,بم,کرمان,medium_airport,BXR,OIKM,29.0842,58.450001,https://ourairports.com/countries/IR/
+OIBL,فرودگاه بندر لنگه,Bandar Lengeh International Airport,بندر لنگه,هرمزگان,medium_airport,BDH,OIBL,26.532283,54.82484,https://ourairports.com/countries/IR/
+OIAM,فرودگاه ماهشهر,Mahshahr Airport,ماهشهر,خوزستان,medium_airport,MRX,OIAM,30.5562,49.151901,https://ourairports.com/countries/IR/
+OINN,فرودگاه نوشهر,Nowshahr Airport,نوشهر,مازندران,medium_airport,NSH,OINN,36.664286,51.46273,https://ourairports.com/countries/IR/
+OINZ,فرودگاه دشت ناز ساری,Sari Dasht-e Naz International Airport,ساری,مازندران,medium_airport,SRY,OINZ,36.644408,53.188761,https://ourairports.com/countries/IR/
+OITR,فرودگاه ارومیه,Urmia Airport,ارومیه,آذربایجان غربی,medium_airport,OMH,OITR,37.6680984497,45.0686988831,https://ourairports.com/countries/IR/
+OIAD,فرودگاه دزفول,Dezful Airport,دزفول,خوزستان,medium_airport,DEF,OIAD,32.434399,48.397598,https://ourairports.com/countries/IR/
+OIHH,فرودگاه همدان,Hamadan Airport,همدان,همدان,medium_airport,HDM,OIHH,34.866416,48.56069,https://ourairports.com/countries/IR/
+OIBP,فرودگاه خلیج فارس,Persian Gulf International Airport,عسلویه,بوشهر,medium_airport,PGU,OIBP,27.379601,52.737701,https://ourairports.com/countries/IR/
+OISR,فرودگاه لامرد,Lamerd Airport,لامرد,فارس,medium_airport,LFM,OISR,27.3727,53.188801,https://ourairports.com/countries/IR/
+OIBS,فرودگاه سیری,Siri Airport,سیری,هرمزگان,medium_airport,SXI,OIBS,25.908899,54.539398,https://ourairports.com/countries/IR/
+OICI,فرودگاه ایلام,Ilam Airport,ایلام,ایلام,medium_airport,IIL,OICI,33.58660125732422,46.40480041503906,https://ourairports.com/countries/IR/
+OIKJ,فرودگاه جیرفت,Jiroft Airport,جیرفت,کرمان,medium_airport,JYR,OIKJ,28.723519,57.675037,https://ourairports.com/countries/IR/
+OIIK,فرودگاه قزوین,Qazvin Airport,قزوین,قزوین,medium_airport,GZW,OIIK,36.240101,50.0471,https://ourairports.com/countries/IR/
+OIKY,فرودگاه سیرجان,Sirjan Airport,سیرجان,کرمان,medium_airport,SYJ,OIKY,29.5509,55.672699,https://ourairports.com/countries/IR/
+OIMT,فرودگاه طبس,Tabas Airport,طبس,یزد,medium_airport,TCX,OIMT,33.667801,56.8927,https://ourairports.com/countries/IR/
+OISY,فرودگاه یاسوج,Yasuj Airport,یاسوج,کهگیلویه و بویراحمد,medium_airport,YES,OISY,30.702238,51.542988,https://ourairports.com/countries/IR/
+OIZB,فرودگاه زابل,Zabol Airport,زابل,سیستان و بلوچستان,medium_airport,ACZ,OIZB,31.098301,61.5439,https://ourairports.com/countries/IR/
+OITP,فرودگاه پارس‌آباد مغان,Parsabad-Moghan Airport,پارس‌آباد,اردبیل,small_airport,PFQ,OITP,39.6036,47.8815,https://ourairports.com/countries/IR/
+IR-0003,فرودگاه آب‌پخش,Ab Pakhsh Airport,آب‌پخش,بوشهر,small_airport,,,29.375799,51.067501,https://ourairports.com/countries/IR/
+OISA,فرودگاه آباده,Abadeh Airport,آباده,فارس,small_airport,,,31.033006,52.785988,https://ourairports.com/countries/IR/
+OIHR,فرودگاه اراک,Arak Airport,اراک,مرکزی,small_airport,AJK,OIHR,34.1381,49.847301,https://ourairports.com/countries/IR/
+OINE,فرودگاه کلاله,Kalaleh Airport,کلاله,گلستان,small_airport,KLM,OINE,37.383301,55.452,https://ourairports.com/countries/IR/
+IR-0172,فرودگاه Khavar-e Seyyed Khalaf,???...Ali-Akbar Airstrip,Khavar-e Seyyed Khalaf,خوزستان,small_airport,,,31.572903,48.671007,https://ourairports.com/countries/IR/
+OITM,فرودگاه سهند مراغه,Sahand Airport,مراغه,آذربایجان شرقی,small_airport,ACP,OITM,37.347999572753906,46.127899169921875,https://ourairports.com/countries/IR/
+IR-0006,فرودگاه قدس,Andimeshk-Karkhe Dam Highway Strip,قدس,خوزستان,closed,,,32.402755,48.181872,https://ourairports.com/countries/IR/
+OICS,فرودگاه سنندج,Sanandaj Airport,,کردستان,medium_airport,SDG,OICS,35.24589920043945,47.00920104980469,https://ourairports.com/countries/IR/
+OICK,فرودگاه خرم‌آباد,Khoram Abad Airport,,لرستان,medium_airport,KHD,OICK,33.43539810180664,48.282901763916016,https://ourairports.com/countries/IR/
+OIMN,فرودگاه بجنورد,Bojnord Airport,بجنورد,خراسان شمالی,medium_airport,BJB,OIMN,37.49300003051758,57.30820083618164,https://ourairports.com/countries/IR/
+OISL,فرودگاه لار,Lar Airport,لار,فارس,medium_airport,LRR,OISL,27.6747,54.383301,https://ourairports.com/countries/IR/
+OINR,فرودگاه رامسر,Ramsar Airport,رامسر,مازندران,medium_airport,RZR,OINR,36.90701,50.687316,https://ourairports.com/countries/IR/
+OIMS,فرودگاه سبزوار,Sabzevar National Airport,سبزوار,خراسان رضوی,medium_airport,AFZ,OIMS,36.16809844970703,57.59519958496094,https://ourairports.com/countries/IR/
+OIAH,فرودگاه گچساران,Gachsaran Airport,گچساران,کهگیلویه و بویراحمد,medium_airport,GCH,OIAH,30.333869,50.833796,https://ourairports.com/countries/IR/
+OIFK,فرودگاه کاشان,Kashan Airport,کاشان,اصفهان,medium_airport,KKS,OIFK,33.895302,51.577,https://ourairports.com/countries/IR/
+OIBQ,فرودگاه خارک,Khark Airport,خارک,بوشهر,medium_airport,KHK,OIBQ,29.260503,50.322193,https://ourairports.com/countries/IR/
+OIZC,فرودگاه چابهار کنارک,Chabahar Konarak International Airport,کنارک,سیستان و بلوچستان,medium_airport,ZBR,OIZC,25.44319,60.382167,https://ourairports.com/countries/IR/
+OIHS,پایگاه هوایی نوژه,Nojeh Air Base,امیرآباد,همدان,medium_airport,NUJ,OIHS,35.211601,48.6534,https://ourairports.com/countries/IR/
+IR-0174,فرودگاه عسلویه,Asalouyeh Airport,عسلویه,بوشهر,closed,,,27.482359,52.612897,https://ourairports.com/countries/IR/
+OIFP,فرودگاه بدر,Badr Air Base,اصفهان,اصفهان,medium_airport,,,32.621101,51.696999,https://ourairports.com/countries/IR/
+OISF,فرودگاه فسا,Fasa Airport,فسا,فارس,medium_airport,FAZ,OISF,28.8918,53.723301,https://ourairports.com/countries/IR/
+OIZI,فرودگاه ایرانشهر,Iranshahr Airport,ایرانشهر,سیستان و بلوچستان,medium_airport,IHR,OIZI,27.236099,60.720001,https://ourairports.com/countries/IR/
+OIBJ,فرودگاه جم,Jam Airport,جم,بوشهر,medium_airport,KNR,OIBJ,27.820499,52.3522,https://ourairports.com/countries/IR/
+OIBV,فرودگاه لاوان,Lavan Airport,لاوان,هرمزگان,medium_airport,LVP,OIBV,26.810742,53.354302,https://ourairports.com/countries/IR/
+OIAI,فرودگاه شهید آسیایی مسجدسلیمان,Shahid Asiyaee Airport,مسجدسلیمان,خوزستان,medium_airport,QMJ,,32.001719,49.268599,https://ourairports.com/countries/IR/
+OIAG,فرودگاه آغاجاری,Aghajari Airport,امیدیه,خوزستان,medium_airport,AKW,OIAG,30.7444,49.6772,https://ourairports.com/countries/IR/
+OIMC,فرودگاه سرخس,Sarakhs Airport,سرخس,خراسان رضوی,medium_airport,CKT,OIMC,36.501202,61.064899,https://ourairports.com/countries/IR/
+OIFS,فرودگاه شهرکرد,Shahrekord Airport,شهرکرد,چهارمحال و بختیاری,medium_airport,CQD,OIFS,32.2971992493,50.842201232899995,https://ourairports.com/countries/IR/
+OITU,فرودگاه ماکو,Maku National Airport,شوط,آذربایجان غربی,medium_airport,IMQ,OITU,39.191293,44.928505,https://ourairports.com/countries/IR/
+IR-0161,پایگاه هوایی عقاب ۴۴,Oghab 44 Airbase,Tarom Rural District,هرمزگان,medium_airport,,,28.04816,55.521791,https://ourairports.com/countries/IR/
+IR-0175,بالگردگاه قلعه‌مرغی,Qaleh Morghi Heliport,تهران,تهران,heliport,,,35.648678,51.373272,https://ourairports.com/countries/IR/
+OITZ,فرودگاه زنجان,Zanjan Airport,زنجان,زنجان,medium_airport,JWN,OITZ,36.7737007141,48.3594017029,https://ourairports.com/countries/IR/
+OIIM,فرودگاه ناجا,Naja Airport,کرج,البرز,small_airport,,,35.776299,50.881001,https://ourairports.com/countries/IR/
+OIZJ,فرودگاه جاسک,Jask Airport,جاسک,هرمزگان,small_airport,JSK,OIZJ,25.654757,57.801718,https://ourairports.com/countries/IR/
+OIIS,فرودگاه سمنان,Semnan Municipal Airport,سمنان,سمنان,small_airport,SNX,OIIS,35.591099,53.495098,https://ourairports.com/countries/IR/
+IR-0171,فرودگاه قلعه علی روشن,Qal'eh 'Ali Rushan,,خوزستان,small_airport,,,32.106055,48.704057,https://ourairports.com/countries/IR/
+OI13,فرودگاه محمودآباد,Mahmudabad Airport,,فارس,small_airport,,,30.0,53.71149826049805,https://ourairports.com/countries/IR/
+IR-0011,فرودگاه شمال منصورآباد,Mansurabad North Airport,,فارس,small_airport,,,30.0358296188,52.8002715111,https://ourairports.com/countries/IR/
+OICZ,فرودگاه الیگودرز,Aligoodarz Airport,,لرستان,small_airport,,,33.38359832763672,49.6963996887207,https://ourairports.com/countries/IR/
+IR-0124,فرودگاه جدید سمنان,Semnan New Airport,,سمنان,small_airport,,,35.3894,53.671398,https://ourairports.com/countries/IR/
+OIBH,فرودگاه بستک,Bastak Airport,,هرمزگان,small_airport,,,27.2127,54.3186,https://ourairports.com/countries/IR/
+IR-0012,فرودگاه غرب تهران,Tehran West Airport,,تهران,small_airport,,,35.7419667495,51.229226589199996,https://ourairports.com/countries/IR/
+IR-0089,Military Runway,Military Runway,,تهران,small_airport,,,35.545758,50.976434,https://ourairports.com/countries/IR/
+IR-0090,Military Runway,Military Runway,,تهران,small_airport,,,35.578874,50.880347,https://ourairports.com/countries/IR/
+IR-0186,فرودگاه Abbasabad,Manzariyeh Drone Airstrip,Abbasabad,قم,small_airport,,,35.027205,50.815219,https://ourairports.com/countries/IR/
+OICD,فرودگاه آبدانان,Abdanan Airport,آبدانان,ایلام,small_airport,,,32.934502,47.483398,https://ourairports.com/countries/IR/
+IR-0043,فرودگاه ابهر,Abhar Flight School Airport,ابهر,زنجان,small_airport,,,36.13005,49.19908,https://ourairports.com/countries/IR/
+OINJ,فرودگاه بیشه‌کلا,Bishe Kola Air Base,آمل,مازندران,small_airport,BSM,OINJ,36.655102,52.349602,https://ourairports.com/countries/IR/
+IR-0181,فرودگاه آمل,Amol Airport,آمل,مازندران,closed,,,36.470798,52.3633,https://ourairports.com/countries/IR/
+IR-0047,فرودگاه آرادان,Aradan Airport,آرادان,سمنان,small_airport,,,35.238897,52.508967,https://ourairports.com/countries/IR/
+IR-0182,فرودگاه بابلسر,Babolsar Airport,بابلسر,مازندران,closed,,,36.711263,52.679699,https://ourairports.com/countries/IR/
+IR-0185,فرودگاه بافق,Bafgh Airport,بافق,یزد,closed,,,31.583332,55.566666,https://ourairports.com/countries/IR/
+IR-0180,فرودگاه بافت,Baft Airport,بافت,کرمان,closed,,,29.2342,56.606899,https://ourairports.com/countries/IR/
+OIKP,فرودگاه هوادریا,Havadarya Airport,بندرعباس,هرمزگان,small_airport,HDR,OIKP,27.1583,56.172501,https://ourairports.com/countries/IR/
+OICB,فرودگاه بانه,Baneh Airport,بانه,کردستان,small_airport,,,35.987701416015625,45.84709930419922,https://ourairports.com/countries/IR/
+IR-0243,فرودگاه بردسیر,Bardsir Airfield,بردسیر,کرمان,small_airport,,,29.864371,56.578903,https://ourairports.com/countries/IR/
+OISD,فرودگاه داراب,Darab Airport,برگان,فارس,small_airport,,,28.7216,54.441299,https://ourairports.com/countries/IR/
+IR-0183,فرودگاه بهشهر,Behshahr Airport,بهشهر,مازندران,closed,,,36.694401,53.5425,https://ourairports.com/countries/IR/
+IR-0017,فرودگاه خور بیرجند,Birjand/Khor Airport,بیرجند,خراسان جنوبی,small_airport,,,32.861727,58.424928,https://ourairports.com/countries/IR/
+IR-0176,فرودگاه برازجان,Borazjan Airport,برازجان,بوشهر,closed,,,29.266666,51.200001,https://ourairports.com/countries/IR/
+IR-0022,پایگاه بهرگان,Bahregan Air Base,بوشهر,بوشهر,small_airport,,,28.90889,50.85616,https://ourairports.com/countries/IR/
+US-OI05,فرودگاه Chashmeh-i-Zaghab,Naeen Military Airport,Chashmeh-i-Zaghab,اصفهان,small_airport,,,33.094298,53.412495,https://ourairports.com/countries/IR/
+IR-0162,فرودگاه چغادک,Choghadak Airport,چغادک,بوشهر,small_airport,,,28.979106,50.988686,https://ourairports.com/countries/IR/
+IR-0226,فرودگاه Dalakeh-ye Haj,Dalakeh Agricultural Airfield,Dalakeh-ye Haj,کرمانشاه,small_airport,,,34.24312,46.80184,https://ourairports.com/countries/IR/
+IR-0179,فرودگاه دامغان,Damghan Airport,دامغان,سمنان,closed,,,36.166698,54.343899,https://ourairports.com/countries/IR/
+IR-0155,فرودگاه دربند,Darband Airport,دربند,کرمان,small_airport,,,31.77942,56.99676,https://ourairports.com/countries/IR/
+OIFH,پایگاه شهید وطن‌پور,Shahid Vatanpour Army Air Base,اصفهان,اصفهان,small_airport,,,32.567166,51.69111,https://ourairports.com/countries/IR/
+IR-0120,فرودگاه اسفراین,Esfarayen Agricultural Airport,اسفراین,خراسان شمالی,small_airport,,,37.017635,57.564388,https://ourairports.com/countries/IR/
+IR-0005,باند جاده‌ای شهید نژاد رضایی,Shahid Nejad Rezaei Highway Strip,اسلام‌آباد غرب,کرمانشاه,small_airport,,,34.070489,46.597095,https://ourairports.com/countries/IR/
+OIIB,فرودگاه ایوانکی,Eyvanekey Aflak-e-Asia Airport,ایوانکی,سمنان,small_airport,,,35.360351,51.98659,https://ourairports.com/countries/IR/
+IR-0156,فرودگاه فهرج,Imam Reza Airport,فهرج,یزد,small_airport,,,31.693937,54.575422,https://ourairports.com/countries/IR/
+IR-0036,فرودگاه فتح,Fath Airport,فردیس,البرز,small_airport,,,35.7154,50.93407,https://ourairports.com/countries/IR/
+IR-0030,فرودگاه Fath Abad,Old Neyshabur Airport,Fath Abad,خراسان رضوی,small_airport,,,36.09398,58.71059,https://ourairports.com/countries/IR/
+IR-0035,فرودگاه فیلستان,Filestan Airport,فیلستان,تهران,closed,,,35.43327,51.64057,https://ourairports.com/countries/IR/
+IR-0072,فرودگاه فین,Fin Agricultural Airport,فین,هرمزگان,small_airport,,,27.61734,55.90797,https://ourairports.com/countries/IR/
+OI19,فرودگاه شهید آریافر,Shahid Aryafar Airport,فیروزآباد,تهران,small_airport,,,35.530835,51.505586,https://ourairports.com/countries/IR/
+IR-0069,فرودگاه Gahkom,Gahkom Airport,Gahkom,هرمزگان,small_airport,,,28.1716,55.82397,https://ourairports.com/countries/IR/
+OI03,فرودگاه گرمسار,Garmsār Southwest Airport,گرمسار,سمنان,small_airport,,,35.174198,52.323299,https://ourairports.com/countries/IR/
+IR-0020,فرودگاه Gaz,Gaz Airport,Gaz,هرمزگان,small_airport,,,26.3901,57.13363,https://ourairports.com/countries/IR/
+IR-0184,فرودگاه قائم‌شهر,Ghaem Shahr Airport,قائم‌شهر,مازندران,closed,,,36.466667,52.866669,https://ourairports.com/countries/IR/
+OIMD,فرودگاه گناباد,Gonabad Airport,گناباد,خراسان رضوی,small_airport,,,34.349998474121094,58.68000030517578,https://ourairports.com/countries/IR/
+IR-OI24,فرودگاه گنبدکاووس,Gonbad-e Kavus Airport,گنبدکاووس,گلستان,small_airport,,,37.246101,55.095901,https://ourairports.com/countries/IR/
+IR-0008,فرودگاه گوره,Goreh Airport,گوره,بوشهر,small_airport,,,29.907236,50.427847,https://ourairports.com/countries/IR/
+IR-0039,فرودگاه Haji Balkan,Gonbad Kavus / Haji Balkan Airport,Haji Balkan,گلستان,small_airport,,,37.20101,55.26871,https://ourairports.com/countries/IR/
+IR-0021,فرودگاه هندورابی,Hendorabi Airport,هندورابی,هرمزگان,small_airport,,,26.68653,53.60539,https://ourairports.com/countries/IR/
+OIFE,فرودگاه هسا,Hesa Airport,Hesa,اصفهان,small_airport,IFH,OIFE,32.928902,51.5611,https://ourairports.com/countries/IR/
+IR-0004,باند جاده‌ای شاهرخی,Shahrokhi Highway Strip,Hesar-e Qujeh Baghi,همدان,small_airport,,,35.234192,48.601653,https://ourairports.com/countries/IR/
+IR-0002,فرودگاه حسینکی,Hoseynaki Military Airfield,Hoseynaki,بوشهر,small_airport,,,29.099199,51.035301,https://ourairports.com/countries/IR/
+OI20,فرودگاه بهرگان,Bahregan Airport,Imam Hassan,بوشهر,small_airport,IAQ,OIBH,29.840099,50.272701,https://ourairports.com/countries/IR/
+IR-0223,فرودگاه Jafarabad,Jafarabad Agricultural Airfield,Jafarabad,قم,small_airport,,,34.82798,50.73128,https://ourairports.com/countries/IR/
+OISJ,فرودگاه جهرم,Jahrom Airport,جهرم,فارس,small_airport,JAR,OISJ,28.586700439499996,53.5791015625,https://ourairports.com/countries/IR/
+IR-0211,فرودگاه جاجرم,Jajarm Airport,جاجرم,خراسان شمالی,small_airport,,,36.96321,56.46507,https://ourairports.com/countries/IR/
+IR-0164,فرودگاه Jakigur,Jakigor Airfield,Jakigur,سیستان و بلوچستان,small_airport,,,26.143819,61.517814,https://ourairports.com/countries/IR/
+IR-0148,فرودگاه Jari Abad,Bayda Agricultural Airport,Jari Abad,فارس,small_airport,,,29.92596,52.49911,https://ourairports.com/countries/IR/
+IR-0064,فرودگاه Karzin,Karzin Airport,Karzin,فارس,small_airport,,,28.4315,53.0847,https://ourairports.com/countries/IR/
+IR-0032,فرودگاه فوق‌سبک کاشمر,Kashmar Ultralight Airport,کاشمر,خراسان رضوی,small_airport,,,35.26288,58.51793,https://ourairports.com/countries/IR/
+IR-0165,فرودگاه کازرون,Kazerun,کازرون,فارس,small_airport,,,29.61274,51.598299,https://ourairports.com/countries/IR/
+IR-0074,فرودگاه افشید,Afshid Airport,کرمان,کرمان,small_airport,,,30.254498,57.212671,https://ourairports.com/countries/IR/
+OITH,فرودگاه خانه,Khaneh Airport,خانه,آذربایجان غربی,small_airport,KHA,OITH,36.729096,45.158084,https://ourairports.com/countries/IR/
+IR-0016,فرودگاه خاش,Khāsh Airport,خاش,سیستان و بلوچستان,small_airport,,,28.239227,61.180453,https://ourairports.com/countries/IR/
+IR-0109,فرودگاه Khatayan,Hezar Jolfa Airstrip,Khatayan,قزوین,small_airport,,,36.096559,50.243765,https://ourairports.com/countries/IR/
+IR-0084,فرودگاه Kherameh,Shamsabad Airport,Kherameh,فارس,small_airport,,,29.527426,53.36493,https://ourairports.com/countries/IR/
+IR-0018,فرودگاه Khomajin,Khomajin Airport,Khomajin,همدان,small_airport,,,35.053018,49.18922,https://ourairports.com/countries/IR/
+IR-0041,فرودگاه خرمدره,Khorramdarreh Airport,خرمدره,زنجان,small_airport,,,36.24192,49.22497,https://ourairports.com/countries/IR/
+OITK,فرودگاه خوی,Khoy Airport,خوی,آذربایجان غربی,small_airport,KHY,OITK,38.4275016784668,44.97359848022461,https://ourairports.com/countries/IR/
+IR-0019,پایگاه هوایی کنارک,Konarak Air Base,کنارک,سیستان و بلوچستان,small_airport,,,25.33187,60.35659,https://ourairports.com/countries/IR/
+IR-0059,فرودگاه کنارتخته,Konartakhteh Airport,کنارتخته,فارس,small_airport,,,29.55221,51.39436,https://ourairports.com/countries/IR/
+IR-0127,فرودگاه کوه مبارک,Kuh Mobarak Airport,کوه مبارک,هرمزگان,closed,,,25.82522,57.32388,https://ourairports.com/countries/IR/
+IR-0014,فرودگاه Langar,Ella North Airport,Langar,خوزستان,small_airport,,,31.92180801,48.87751713,https://ourairports.com/countries/IR/
+IR-0149,فرودگاه لپویی,Lapui Airport,لپویی,فارس,small_airport,,,29.80889,52.66683,https://ourairports.com/countries/IR/
+OINM,فرودگاه محمودآباد,Mahmood Abad Airport,محمودآباد,اصفهان,small_airport,,,34.169166564941406,51.317501068115234,https://ourairports.com/countries/IR/
+OIHM,فرودگاه ملایر,Malayer Airport,ملایر,همدان,small_airport,,,34.28333282470703,48.81666564941406,https://ourairports.com/countries/IR/
+IR-0229,فرودگاه Marjan,Marjan Airfield,Marjan,کرمانشاه,small_airport,,,34.2513,45.83093,https://ourairports.com/countries/IR/
+IR-0119,فرودگاه Mayamey,Mayamey Airport,Mayamey,سمنان,small_airport,,,36.421453,55.675084,https://ourairports.com/countries/IR/
+OI1C,فرودگاه Mehtar Kalateh,Mehtar Kalateh Airport,Mehtar Kalateh,گلستان,small_airport,,,36.856899,54.202202,https://ourairports.com/countries/IR/
+IR-0080,فرودگاه میبد,Meybod Airport,میبد,یزد,small_airport,,,32.23082,53.95826,https://ourairports.com/countries/IR/
+IR-0129,فرودگاه میناب,Minab Airport,میناب,هرمزگان,closed,,,27.09808,57.08056,https://ourairports.com/countries/IR/
+IR-0038,فرودگاه کشاورزی میرمیرُو,Mirmiro Agricultural Airport,Mirmiro,کرمانشاه,small_airport,,,34.56826,45.82255,https://ourairports.com/countries/IR/
+IR-0163,فرودگاه محمدشهر,??? 'Greenhouse town' Airport,محمدشهر,خراسان جنوبی,small_airport,,,32.86475,59.027199,https://ourairports.com/countries/IR/
+IR-0050,فرودگاه نمک‌آبرود,Namakabrud Airport,نمک‌آبرود,مازندران,small_airport,,,36.68704,51.3089,https://ourairports.com/countries/IR/
+IR-0031,فرودگاه گلایدر نیشابور,Neyshabur Gliderport,نیشابور,خراسان رضوی,small_airport,,,36.24626,58.9049,https://ourairports.com/countries/IR/
+IR-0042,فرودگاه اسفرورین,Esfarvarin Airport,Nowdehak,قزوین,small_airport,,,35.95323,49.59599,https://ourairports.com/countries/IR/
+OIAJ,فرودگاه امیدیه,Omidiyeh Airport,امیدیه,خوزستان,small_airport,OMI,OIAJ,30.835199,49.534901,https://ourairports.com/countries/IR/
+IR-0015,فرودگاه Paypol-e-Vosta,Khar Rud Airport,Paypol-e-Vosta,قزوین,small_airport,,,35.943639,50.082056,https://ourairports.com/countries/IR/
+OIIC,پایگاه هوایی منظریه,Manzariyeh Air Base,Qāshqābolāq,قم,small_airport,,,34.984001,50.806198,https://ourairports.com/countries/IR/
+IR-0177,فرودگاه قصر شیرین,Qasr-e Shirin Airport,قصر شیرین,کرمانشاه,closed,,,34.516666,45.566666,https://ourairports.com/countries/IR/
+IR-0057,فرودگاه گردشگری آسمان آبی قشم,Qeshm Blue Sky Tourism Airport,قشم,هرمزگان,small_airport,,,26.93232,56.24459,https://ourairports.com/countries/IR/
+IR-0178,فرودگاه قم (در حال ساخت در نام منبع),Qom International Airport (under contstruction),قم,قم,closed,,,34.58114,50.657481,https://ourairports.com/countries/IR/
+IR-0106,فرودگاه کشاورزی جعفرآباد,Jafarabad Agricultural Airport,قم,قم,small_airport,,,34.786497,50.587244,https://ourairports.com/countries/IR/
+IR-0170,فرودگاه قمرود,Qomrud Airport,قم,قم,small_airport,,,34.764019,50.912629,https://ourairports.com/countries/IR/
+IR-0239,فرودگاه رازی,Razi Agricultural Airfield,رازی,اصفهان,small_airport,,,32.22139,51.90124,https://ourairports.com/countries/IR/
+OITS,فرودگاه سقز,Saghez Airport,سقز,کردستان,small_airport,,,36.211407,46.313124,https://ourairports.com/countries/IR/
+OIZS,فرودگاه سراوان,Saravan Airport,سراوان,سیستان و بلوچستان,small_airport,,,27.4193,62.3158,https://ourairports.com/countries/IR/
+IR-0083,فرودگاه Sarchahan,Dar Airport,Sarchahan,هرمزگان,small_airport,,,28.064918,55.845244,https://ourairports.com/countries/IR/
+IR-0105,فرودگاه ساوه,Shahid Tahmouresi Airfield,ساوه,مرکزی,small_airport,,,34.985667,50.371786,https://ourairports.com/countries/IR/
+IR-0010,فرودگاه شرق اصفهان,Esfahan East Airport,Sejzi,اصفهان,small_airport,,,32.582692,52.002218,https://ourairports.com/countries/IR/
+IR-001,فرودگاه شبستر,Vayqan Air Base,شبستر,آذربایجان شرقی,small_airport,,,38.071998596191406,45.72359848022461,https://ourairports.com/countries/IR/
+IR-0007,فرودگاه شادگان,Shadegan Airport,شادگان,خوزستان,small_airport,,,30.664429,48.644489,https://ourairports.com/countries/IR/
+OIMJ,فرودگاه شاهرود,Shahrud International Airport,شاهرود,سمنان,small_airport,RUD,OIMJ,36.424889,55.104289,https://ourairports.com/countries/IR/
+IR-0123,پایگاه هوایی قشم,Qeshm Air Base,Shib Deraz,هرمزگان,small_airport,,,26.70306,55.9516,https://ourairports.com/countries/IR/
+OIMX,فرودگاه Soga,Soga Airport,Soga,گلستان,small_airport,,,37.627899,56.1731,https://ourairports.com/countries/IR/
+IR-0009,فرودگاه Southern Qalind Village,Behbehan Northwest Airport,Southern Qalind Village,خوزستان,small_airport,,,30.731452,50.114114,https://ourairports.com/countries/IR/
+IR-0013,فرودگاه Taleb Beygi,Sarvestan Airport,Taleb Beygi,فارس,small_airport,,,29.235207,53.127337,https://ourairports.com/countries/IR/
+IR-0068,فرودگاه Teherk,Nikshahr Airport,Teherk,سیستان و بلوچستان,small_airport,,,26.25217,60.3439,https://ourairports.com/countries/IR/
+OIID,پایگاه دوشان‌تپه,Doshan Tappeh Air Base,تهران,تهران,small_airport,,,35.702999,51.475101,https://ourairports.com/countries/IR/
+IR-0023,فرودگاه سپهر,Sepehr Airport,تهران,تهران,small_airport,,,35.748152,51.602685,https://ourairports.com/countries/IR/
+IR-0221,باند پایگاه صابرین,Saberin Base Airstrip,تهران,تهران,small_airport,,,35.68411,51.52019,https://ourairports.com/countries/IR/
+IR-0086,فرودگاه تنب بزرگ,Tonb-e Bozorg Airport,تنب بزرگ,هرمزگان,small_airport,,,26.25836,55.31579,https://ourairports.com/countries/IR/
+IR-0085,فرودگاه تنب کوچک,Tonb-e Kochak Airport,تنب کوچک,هرمزگان,small_airport,,,26.24331,55.14556,https://ourairports.com/countries/IR/
+IR-0125,فرودگاه تودشک,Toodeshk Airport,تودشک,اصفهان,small_airport,,,32.74232,52.66679,https://ourairports.com/countries/IR/
+OIMH,فرودگاه تربت حیدریه,Torbat-e Heydarieh Airport,تربت حیدریه,خراسان رضوی,small_airport,,,35.266700744628906,59.21670150756836,https://ourairports.com/countries/IR/
+IR-0095,فرودگاه ورامین,Asgar Abad Airport,ورامین,تهران,small_airport,,,35.334787,51.666161,https://ourairports.com/countries/IR/
+OISO,فرودگاه زرقان,Zarqan Airport,زرقان,فارس,small_airport,,,29.754728,52.693691,https://ourairports.com/countries/IR/
+OIFV,فرودگاه زرین‌شهر,Zarrinshahr Airport,زرین‌شهر,اصفهان,small_airport,,,32.32740020751953,51.37730026245117,https://ourairports.com/countries/IR/
+IR-0210,فرودگاه Zergh Abad,Zergh Abad Agricultural Airport,Zergh Abad,خراسان شمالی,small_airport,,,37.044625,57.278175,https://ourairports.com/countries/IR/
+IR-0051,فرودگاه زیباکنار,Zibakenar Airport,زیباکنار,گیلان,small_airport,,,37.45042,49.88422,https://ourairports.com/countries/IR/
+IR-0088,Military Helipads (2x),Military Helipads (2x),,تهران,heliport,,,35.529266,51.004323,https://ourairports.com/countries/IR/
+IR-0091,Military Heliport Runway (39x),Military Heliport Runway (39x),,تهران,heliport,,,35.711762,50.934827,https://ourairports.com/countries/IR/
+IR-0236,بالگردگاه بیمارستان برکت,Barekat Hospital Heliport,,تهران,heliport,,,35.72437,51.24715,https://ourairports.com/countries/IR/
+IR-0187,بالگردگاه کرج,Karaj,,البرز,heliport,,,35.879646,50.891459,https://ourairports.com/countries/IR/
+IR-0062,بالگردگاه آبادان,Hazrat Zeinab Hospital Heliport,آبادان,خوزستان,heliport,,,30.00612,48.52599,https://ourairports.com/countries/IR/
+IR-0044,بالگردگاه ابهر,Abhar Heliport,ابهر,زنجان,heliport,,,36.13321,49.1988,https://ourairports.com/countries/IR/
+IR-0110,بالگردگاه Abyek-e Sofla,Qazvin Province Army Airfield,Abyek-e Sofla,قزوین,heliport,,,36.049396,50.484237,https://ourairports.com/countries/IR/
+IR-0027,بالگردگاه اهواز,Ahvaz Air Defense Base heliport,اهواز,خوزستان,heliport,,,31.375906,48.650704,https://ourairports.com/countries/IR/
+IR-0173,بالگردگاه اهواز,Naft Hospital Heliport,اهواز,خوزستان,heliport,,,31.344387,48.729561,https://ourairports.com/countries/IR/
+IR-0034,بالگردگاه آمل,Amol Heliport,آمل,مازندران,heliport,,,36.45814,52.35132,https://ourairports.com/countries/IR/
+IR-0087,بالگردگاه Amuk-e-pāyin,Amuk-e-pāyin Military Helipad,Amuk-e-pāyin,تهران,heliport,,,35.309329,51.139072,https://ourairports.com/countries/IR/
+IR-0097,بالگردگاه Amuk-e-pāyin,Red Crescent Relief and Rescue Base Heliport,Amuk-e-pāyin,تهران,heliport,,,35.307931,51.178894,https://ourairports.com/countries/IR/
+IR-0225,بالگردگاه Asadabad,Ga'em Hospital Heliport,Asadabad,همدان,heliport,,,34.79161,48.11913,https://ourairports.com/countries/IR/
+IR-0135,بالگردگاه عسلویه,Asalouyeh Hospital Heliport,عسلویه,بوشهر,heliport,,,27.47385,52.61568,https://ourairports.com/countries/IR/
+IR-0078,بالگردگاه بافق,Valiasr Hospital Heliport,بافق,یزد,heliport,,,31.60766,55.41862,https://ourairports.com/countries/IR/
+IR-0073,بالگردگاه بافت,Khatam Anbiya Hospital Heliport,بافت,کرمان,heliport,,,29.23665,56.57679,https://ourairports.com/countries/IR/
+IR-0154,بالگردگاه Baghin,Kerman Power Plant Heliport,Baghin,کرمان,heliport,,,30.20311,56.79187,https://ourairports.com/countries/IR/
+IR-0024,بالگردگاه Bampour,Bampour Heliport,Bampour,سیستان و بلوچستان,heliport,,,27.200099,60.464098,https://ourairports.com/countries/IR/
+IR-0070,بالگردگاه بندرعباس,Khalij-e Fars (Persian Gulf) Hospital Heliport,بندرعباس,هرمزگان,heliport,,,27.21015,56.33501,https://ourairports.com/countries/IR/
+IR-0071,بالگردگاه بندرعباس,Shahid Mohammadi Hospital Heliport,بندرعباس,هرمزگان,heliport,,,27.19365,56.29807,https://ourairports.com/countries/IR/
+IR-0193,بالگردگاه بندرعباس,Navy Specialized Hospital Heliport,بندرعباس,هرمزگان,heliport,,,27.16664,56.22977,https://ourairports.com/countries/IR/
+IR-0194,بالگردگاه بندرعباس,Shahid Bahonar Port Heliport,بندرعباس,هرمزگان,heliport,,,27.150607,56.215881,https://ourairports.com/countries/IR/
+IR-0061,بالگردگاه بندر گناوه,Amir Al Momenin Hospital Heliport,بندر گناوه,بوشهر,heliport,,,29.59029,50.5584,https://ourairports.com/countries/IR/
+IR-0202,فرودگاه بندر گناوه,Ganaveh Airport,بندر گناوه,بوشهر,closed,,,29.576775,50.5558,https://ourairports.com/countries/IR/
+IR-0137,بالگردگاه بندر کنگان,Imam Khomeini Hospital Heliport,بندر کنگان,بوشهر,heliport,,,27.85606,52.04695,https://ourairports.com/countries/IR/
+IR-0195,بالگردگاه بندر خمیر,Bandar Khamir Heliport,بندر خمیر,هرمزگان,heliport,,,26.952129,55.575556,https://ourairports.com/countries/IR/
+IR-0058,بالگردگاه بندر لنگه,Shohada Hospital Heliport,بندر لنگه,هرمزگان,heliport,,,26.58171,54.9134,https://ourairports.com/countries/IR/
+IR-0136,بالگردگاه Bandar-e Mogham,Bandar-e Mogham Heliport,Bandar-e Mogham,هرمزگان,heliport,,,26.97077,53.48921,https://ourairports.com/countries/IR/
+IR-0203,بالگردگاه Bang,PetroIran Bang Heliport,Bang,بوشهر,heliport,,,29.738814,50.351344,https://ourairports.com/countries/IR/
+IR-0242,بالگردگاه بردسیر,Qaem Hospital Heliport,بردسیر,کرمان,heliport,,,29.90911,56.56077,https://ourairports.com/countries/IR/
+IR-0144,بالگردگاه Basht,Shohada Hospital Heliport,Basht,کهگیلویه و بویراحمد,heliport,,,30.3704,51.15521,https://ourairports.com/countries/IR/
+IR-0168,بالگردگاه بازرگان,Bazargan Gas Measuring Station Helipad,بازرگان,آذربایجان غربی,heliport,,,39.396964,44.397418,https://ourairports.com/countries/IR/
+IR-0066,بالگردگاه بهبهان,Behbahan Valiasr Hospital Heliport,بهبهان,خوزستان,heliport,,,30.61104,50.20473,https://ourairports.com/countries/IR/
+IR-0208,بالگردگاه بجنورد,North Khorasan Red Crescent Heliport,بجنورد,خراسان شمالی,heliport,,,37.421868,57.283176,https://ourairports.com/countries/IR/
+IR-0209,بالگردگاه بجنورد,Imam Ali Special Clinic Heliport,بجنورد,خراسان شمالی,heliport,,,37.452998,57.320283,https://ourairports.com/countries/IR/
+IR-0138,بالگردگاه بوشهر,Imam Ali Hospital Heliport,بوشهر,بوشهر,heliport,,,28.92862,50.82229,https://ourairports.com/countries/IR/
+IR-0201,بالگردگاه بوشهر,Bushehr Nuclear Power Plant Heliport,بوشهر,بوشهر,heliport,,,28.836321,50.888297,https://ourairports.com/countries/IR/
+IR-0025,فرودگاه جدید چابهار (در حال ساخت در نام منبع),New Chabahar International Airport (under construction),چابهار,سیستان و بلوچستان,closed,,,25.386937,60.777814,https://ourairports.com/countries/IR/
+IR-0054,بالگردگاه چابهار,Chabahar Ramin Beach Police Heliport,چابهار,سیستان و بلوچستان,heliport,,,25.27305,60.74962,https://ourairports.com/countries/IR/
+IR-0134,بالگردگاه Chah Mobarak,Imam Khomeini Hospital Heliport,Chah Mobarak,بوشهر,heliport,,,27.37567,52.78668,https://ourairports.com/countries/IR/
+IR-0169,بالگردگاه چالدران,Suleiman Aghl Border Post Helipad,چالدران,آذربایجان غربی,heliport,,,39.367309,44.042081,https://ourairports.com/countries/IR/
+IR-0048,بالگردگاه دماوند,Third Shaban Hospital Heliport,دماوند,تهران,heliport,,,35.69557,52.03871,https://ourairports.com/countries/IR/
+IR-0218,بالگردگاه دامغان,Damghan Provincial Hospital Heliport,دامغان,سمنان,heliport,,,36.17041,54.30714,https://ourairports.com/countries/IR/
+IR-0151,بالگردگاه داراب,Imam Hasan al-Mojtaba Hospital Heliport,داراب,فارس,heliport,,,28.74251,54.55593,https://ourairports.com/countries/IR/
+IR-0235,بالگردگاه Devin,Shirvan Combine Cycle Power Plant Heliport,Devin,خراسان شمالی,heliport,,,37.33753,58.05079,https://ourairports.com/countries/IR/
+IR-0188,بالگردگاه Dolab,Dolab Heliport,Dolab,هرمزگان,heliport,,,26.542105,55.289185,https://ourairports.com/countries/IR/
+IR-0147,بالگردگاه Dorodzan,Dorodzan Dam Heliport,Dorodzan,فارس,heliport,,,30.21176,52.41705,https://ourairports.com/countries/IR/
+IR-0146,بالگردگاه اقلید,Eqlid Red Crescent Heliport,اقلید,فارس,heliport,,,30.85656,52.53252,https://ourairports.com/countries/IR/
+IR-0121,بالگردگاه اسفراین,Esfarayen Heliport,اسفراین,خراسان شمالی,heliport,,,37.07381,57.527474,https://ourairports.com/countries/IR/
+IR-0224,بالگردگاه فامنین,Imam Hassan Hospital Heliport,فامنین,همدان,heliport,,,35.11759,48.97889,https://ourairports.com/countries/IR/
+IR-0026,بالگردگاه Farsi Island,Farsi Island Heliport,Farsi Island,بوشهر,heliport,,,27.992575,50.172131,https://ourairports.com/countries/IR/
+IR-0063,بالگردگاه فیروزآباد,Qaem Hospital Heliport,فیروزآباد,فارس,heliport,,,28.83819,52.58915,https://ourairports.com/countries/IR/
+IR-0118,بالگردگاه فیروزکوه,Imam Khomeini Hospital Heliport,فیروزکوه,تهران,heliport,,,35.754165,52.737608,https://ourairports.com/countries/IR/
+IR-0094,بالگردگاه گرمسار,Motamedi Hospital Garmsar Heliport,گرمسار,سمنان,heliport,,,35.209278,52.367351,https://ourairports.com/countries/IR/
+IR-0189,بالگردگاه Gasheh,Gasheh Police Station Heliport,Gasheh,هرمزگان,heliport,,,26.525349,54.838612,https://ourairports.com/countries/IR/
+IR-0240,بالگردگاه Gharneh,Shahid Sahraei Training Heliport,Gharneh,اصفهان,heliport,,,32.43312,52.01684,https://ourairports.com/countries/IR/
+IR-0028,بالگردگاه قدس,Camp Andimeshk West Heliport,قدس,خوزستان,heliport,,,32.413772,48.166992,https://ourairports.com/countries/IR/
+IR-0029,بالگردگاه قدس,Camp Andimeshk East Heliport,قدس,خوزستان,heliport,,,32.416335,48.17769,https://ourairports.com/countries/IR/
+IR-0103,بالگردگاه همدان,Farshchian Cardiovascular Hospital Heliport,همدان,همدان,heliport,,,34.787449,48.483219,https://ourairports.com/countries/IR/
+IR-0130,بالگردگاه Hasan Langi-ye Bala,Hasan Langi-ye Bala Police Station Heliport,Hasan Langi-ye Bala,هرمزگان,heliport,,,27.39015,56.91369,https://ourairports.com/countries/IR/
+IR-0204,بالگردگاه Hendijan,Hendijan Hospital Heliport,Hendijan,خوزستان,heliport,,,30.246647,49.704028,https://ourairports.com/countries/IR/
+IR-0212,بالگردگاه جاجرم,Jajarm Iran Alumina Company Heliport,جاجرم,خراسان شمالی,heliport,,,36.95354,56.35295,https://ourairports.com/countries/IR/
+IR-0213,بالگردگاه جاجرم,Javadol-Aeme Hospital Heliport,جاجرم,خراسان شمالی,heliport,,,36.95786,56.3437,https://ourairports.com/countries/IR/
+IR-0200,بالگردگاه جم,Tohid Hospital Heliport,جم,بوشهر,heliport,,,27.820197,52.33149,https://ourairports.com/countries/IR/
+IR-0100,بالگردگاه جوانرود,Javanrūd Hospital Heliport,جوانرود,کرمانشاه,heliport,,,34.803571,46.502006,https://ourairports.com/countries/IR/
+IR-0107,بالگردگاه کبودرآهنگ,Imam Reza Hospital Heliport,کبودرآهنگ,همدان,heliport,,,35.217661,48.730186,https://ourairports.com/countries/IR/
+IR-0076,بالگردگاه کرمان,Shahid Bahonar Hospital Heliport,کرمان,کرمان,heliport,,,30.28823,57.06837,https://ourairports.com/countries/IR/
+IR-0077,بالگردگاه کرمان,Afzalipour Hospital Heliport,کرمان,کرمان,heliport,,,30.2551,57.0998,https://ourairports.com/countries/IR/
+IR-0102,بالگردگاه کرمانشاه,Imam Reza Hospital Heliport,کرمانشاه,کرمانشاه,heliport,,,34.378947,47.131025,https://ourairports.com/countries/IR/
+IR-0122,فرودگاه Khadem Anlu,Khadem Anlu Airport,Khadem Anlu,خراسان رضوی,closed,,,37.279504,58.827439,https://ourairports.com/countries/IR/
+IR-0139,فرودگاه Khargo,Khargo Airstrip,Khargo,بوشهر,closed,,,29.33337,50.35069,https://ourairports.com/countries/IR/
+IR-0060,بالگردگاه خارک,Khark Oil Industry Hospital Heliport,خارک,بوشهر,heliport,,,29.25446,50.32023,https://ourairports.com/countries/IR/
+IR-0160,بالگردگاه خرم‌آباد,Khorramabad Heliport,خرم‌آباد,لرستان,heliport,,,33.548977,48.208742,https://ourairports.com/countries/IR/
+IR-0045,بالگردگاه خرمدره,South Ghazal Heliport,خرمدره,زنجان,heliport,,,36.25167,49.20246,https://ourairports.com/countries/IR/
+IR-0108,بالگردگاه خرمدره,Minoo Heliport,خرمدره,زنجان,heliport,,,36.202176,49.212288,https://ourairports.com/countries/IR/
+IR-0101,بالگردگاه Khosravi,Khosravi Heliport,Khosravi,کرمانشاه,heliport,,,34.368632,45.488651,https://ourairports.com/countries/IR/
+IR-0233,بالگردگاه Khosravi,Khosravi Border Patrol Heliport,Khosravi,کرمانشاه,heliport,,,34.39121,45.47892,https://ourairports.com/countries/IR/
+IR-0131,فرودگاه قدیمی کیش,Former Kish Airport,کیش,هرمزگان,closed,,,26.5491,53.97661,https://ourairports.com/countries/IR/
+IR-0196,بالگردگاه کیش,KFZO Villa Heliport,کیش,هرمزگان,heliport,,,26.532226,54.035055,https://ourairports.com/countries/IR/
+IR-0198,بالگردگاه کیش,Kish Police Command Heliport,کیش,هرمزگان,heliport,,,26.536419,54.002734,https://ourairports.com/countries/IR/
+IR-0199,بالگردگاه کیش,Kish Hospital Heliport,کیش,هرمزگان,heliport,,,26.558677,53.984542,https://ourairports.com/countries/IR/
+IR-0055,بالگردگاه کنارک,Konarak Naval Heliport,کنارک,سیستان و بلوچستان,heliport,,,25.29913,60.4376,https://ourairports.com/countries/IR/
+IR-0190,بالگردگاه کنارک,Konarak 10th Tactical Base Heliport,کنارک,سیستان و بلوچستان,heliport,,,25.366041,60.362011,https://ourairports.com/countries/IR/
+IR-0152,بالگردگاه Koshkuye,Mehararan Oil Transfer Facility Heliport,Koshkuye,هرمزگان,heliport,,,28.5816,55.77152,https://ourairports.com/countries/IR/
+IR-0197,بالگردگاه لار,Lar Hospital Heliport,لار,فارس,heliport,,,27.655003,54.292138,https://ourairports.com/countries/IR/
+IR-0132,بالگردگاه لاوان,Lavan Helicopter Base,لاوان,هرمزگان,heliport,,,26.79664,53.3838,https://ourairports.com/countries/IR/
+IR-0126,بالگردگاه Lirdaf,Lirdaf Police Station Heliport,Lirdaf,هرمزگان,heliport,,,25.65106,58.86936,https://ourairports.com/countries/IR/
+IR-0166,بالگردگاه ماکو,Yarem Qayah-e Olya Border Post Helipad,ماکو,آذربایجان غربی,heliport,,,39.469653,44.417446,https://ourairports.com/countries/IR/
+IR-0205,بالگردگاه مشهد,Shahid Bagheri Complex Heliport,مشهد,خراسان رضوی,heliport,,,36.44462,59.49088,https://ourairports.com/countries/IR/
+IR-0215,بالگردگاه Mayamey,Imam Reza Hospital Heliport,Mayamey,سمنان,heliport,,,36.40841,55.67325,https://ourairports.com/countries/IR/
+IR-0081,بالگردگاه میبد,Imam Sadegh Hospital Heliport,میبد,یزد,heliport,,,32.22224,54.02164,https://ourairports.com/countries/IR/
+IR-0157,فرودگاه میبد,Meybod Airfield,میبد,یزد,closed,,,32.25874,54.08914,https://ourairports.com/countries/IR/
+IR-0040,بالگردگاه میانه,Mianeh Emergency Heliport,میانه,آذربایجان شرقی,heliport,,,37.4417,47.71147,https://ourairports.com/countries/IR/
+IR-0056,بالگردگاه میناب,Hazrat Abolfazl Hospital Heliport,میناب,هرمزگان,heliport,,,27.11536,57.06621,https://ourairports.com/countries/IR/
+IR-0191,بالگردگاه میناب,Esteghlal Dam Heliport,میناب,هرمزگان,heliport,,,27.157243,57.099,https://ourairports.com/countries/IR/
+IR-0192,بالگردگاه میناب,Payam Noor University Minab Campus Heliport,میناب,هرمزگان,heliport,,,27.087376,57.105165,https://ourairports.com/countries/IR/
+IR-0158,بالگردگاه نائین,Naeen Hospital Heliport,نائین,اصفهان,heliport,,,32.8486,53.08569,https://ourairports.com/countries/IR/
+IR-0214,بالگردگاه Nardin,Nardin Heliport,Nardin,خراسان شمالی,heliport,,,37.039251,55.801349,https://ourairports.com/countries/IR/
+IR-0141,بالگردگاه Paradis,Paznan Oil Facility Heliport,Paradis,خوزستان,heliport,,,30.33635,50.28434,https://ourairports.com/countries/IR/
+IR-0116,بالگردگاه پردیس,Pardis Heliport,پردیس,تهران,heliport,,,35.734343,51.834087,https://ourairports.com/countries/IR/
+IR-0033,فرودگاه پارسیان,Parsiyan Airport,پارسیان,هرمزگان,closed,,,27.22208,53.02638,https://ourairports.com/countries/IR/
+IR-0133,بالگردگاه پارسیان,Rostamani Parsiyan Hospital Heliport,پارسیان,هرمزگان,heliport,,,27.17552,53.04576,https://ourairports.com/countries/IR/
+IR-0053,بالگردگاه پسابندر,Pasabandar Heliport,پسابندر,سیستان و بلوچستان,heliport,,,25.06605,61.40658,https://ourairports.com/countries/IR/
+IR-0244,فرودگاه پیشین,Pishin Airfield,پیشین,سیستان و بلوچستان,closed,,,26.07666,61.72825,https://ourairports.com/countries/IR/
+IR-0167,بالگردگاه Qaleh Darrehsi Rural District,Kharmanyeri Military Base Helipad,Qaleh Darrehsi Rural District,آذربایجان غربی,heliport,,,39.406612,44.426471,https://ourairports.com/countries/IR/
+IR-0049,بالگردگاه قرچک,Shahid Sattari Hospital Heliport,قرچک,تهران,heliport,,,35.44636,51.56062,https://ourairports.com/countries/IR/
+IR-0230,بالگردگاه قصر شیرین,Qale Sefid Border Heliport,قصر شیرین,کرمانشاه,heliport,,,34.5512,45.63483,https://ourairports.com/countries/IR/
+IR-0231,بالگردگاه قصر شیرین,Qasr-e Shirin Border Regiment Medical Heliport,قصر شیرین,کرمانشاه,heliport,,,34.52559,45.60622,https://ourairports.com/countries/IR/
+IR-0232,بالگردگاه قصر شیرین,Qasr-e Shirin Hospital Heliport,قصر شیرین,کرمانشاه,heliport,,,34.50755,45.5948,https://ourairports.com/countries/IR/
+IR-0046,بالگردگاه قزوین,Qazvin Provincial Hospital Heliport,قزوین,قزوین,heliport,,,36.3242,49.99643,https://ourairports.com/countries/IR/
+IR-0098,بالگردگاه قم,Shahid Beheshti Hospital Heliport,قم,قم,heliport,,,34.666357,50.882907,https://ourairports.com/countries/IR/
+IR-0099,بالگردگاه قم,Imam Reza Hospital Heliport,قم,قم,heliport,,,34.599228,50.801519,https://ourairports.com/countries/IR/
+IR-0234,بالگردگاه قوچان,Islamic Azad University of Quchan Heliport,قوچان,خراسان رضوی,heliport,,,37.06685,58.53776,https://ourairports.com/countries/IR/
+IR-0241,بالگردگاه رازی,Razi Industrial Park Emergency Heliport,رازی,اصفهان,heliport,,,32.21557,51.83159,https://ourairports.com/countries/IR/
+IR-0067,بالگردگاه Rig-e Kaput,Iranshahr Thermal Power Plant Heliport,Rig-e Kaput,سیستان و بلوچستان,heliport,,,27.22727,60.48923,https://ourairports.com/countries/IR/
+IR-0104,بالگردگاه Rowan,Rowan Power Plant Heliport,Rowan,همدان,heliport,,,35.133543,48.85354,https://ourairports.com/countries/IR/
+IR-0117,بالگردگاه رودهن,Hazrat Mohammad Clinic Rudehen Heliport,رودهن,تهران,heliport,,,35.73332,51.90557,https://ourairports.com/countries/IR/
+IR-0206,بالگردگاه سرخس,Luqman Hakim Hospital Heliport,سرخس,خراسان رضوی,heliport,,,36.551,61.16002,https://ourairports.com/countries/IR/
+IR-0245,بالگردگاه سراوان,Saravan Iranmehr Hospital Heliport,سراوان,سیستان و بلوچستان,heliport,,,27.3634,62.34892,https://ourairports.com/countries/IR/
+IR-0142,بالگردگاه سردشت,Sardasht Gas Facility Heliport,سردشت,خوزستان,heliport,,,30.34588,50.22587,https://ourairports.com/countries/IR/
+IR-0228,فرودگاه Sarmast,Sarmast Agricultural Airfield,Sarmast,کرمانشاه,closed,,,34.03876,46.31855,https://ourairports.com/countries/IR/
+IR-0227,بالگردگاه سرپل ذهاب,Shohada Hospital Heliport,سرپل ذهاب,کرمانشاه,heliport,,,34.45106,45.87192,https://ourairports.com/countries/IR/
+IR-0219,بالگردگاه سمنان,Kosar Hospital Heliport,سمنان,سمنان,heliport,,,35.597044,53.371888,https://ourairports.com/countries/IR/
+IR-0220,بالگردگاه سمنان,Semnan Provincial Police Headquarters Heliport,سمنان,سمنان,heliport,,,35.59018,53.38262,https://ourairports.com/countries/IR/
+IR-0150,فرودگاه سیف‌آباد,Seyf Abad Airport,سیف‌آباد,فارس,closed,,,29.2824,52.96275,https://ourairports.com/countries/IR/
+IR-0065,بالگردگاه شادگان,Shahid Moarebi Zadeh Hospital Heliport,شادگان,خوزستان,heliport,,,30.66143,48.65149,https://ourairports.com/countries/IR/
+IR-0216,بالگردگاه شاهرود,158th Shahroud Ranger Brigade Heliport,شاهرود,سمنان,heliport,,,36.41335,54.99161,https://ourairports.com/countries/IR/
+IR-0217,بالگردگاه شاهرود,Imam Hossein Hospital Shahroud Heliport,شاهرود,سمنان,heliport,,,36.42123,55.00124,https://ourairports.com/countries/IR/
+IR-0143,بالگردگاه Shams-e Arab,Dasht Gaz Oil Facility Heliport,Shams-e Arab,کهگیلویه و بویراحمد,heliport,,,30.39992,50.61564,https://ourairports.com/countries/IR/
+IR-0222,بالگردگاه Shamsabad,Shamsabad Industrial City Heliport,Shamsabad,تهران,heliport,,,35.3584,51.22359,https://ourairports.com/countries/IR/
+IR-0207,بالگردگاه شیروان,Khatam al-Anbia Hospital Heliport,شیروان,خراسان شمالی,heliport,,,37.376092,57.951346,https://ourairports.com/countries/IR/
+IR-0153,بالگردگاه سیرجان,Imam Reza Hospital Heliport,سیرجان,کرمان,heliport,,,29.44055,55.70242,https://ourairports.com/countries/IR/
+IR-0037,بالگردگاه سنقر,Sonqor Heliport,سنقر,کرمانشاه,heliport,,,34.78199,47.58784,https://ourairports.com/countries/IR/
+IR-0052,بالگردگاه Tamp Kuh,Gabd-Kumb Border Heliport,Tamp Kuh,سیستان و بلوچستان,heliport,,,25.38261,61.65259,https://ourairports.com/countries/IR/
+IR-0082,فرودگاه Tashkuye,Tashkuye Airport,Tashkuye,هرمزگان,closed,,,28.129664,55.440938,https://ourairports.com/countries/IR/
+IR-0092,بالگردگاه تهران,Military Helipads (6x),تهران,تهران,heliport,,,35.503671,51.015551,https://ourairports.com/countries/IR/
+IR-0093,بالگردگاه تهران,Police Helipad,تهران,تهران,heliport,,,35.470064,51.014671,https://ourairports.com/countries/IR/
+IR-0111,بالگردگاه چیتگر,Cheetgar Heliport,تهران,تهران,heliport,,,35.74959,51.20801,https://ourairports.com/countries/IR/
+IR-0112,بالگردگاه آکادمی ملی المپیک,Iran National Olympic Academy Heliport,تهران,تهران,heliport,,,35.780123,51.401709,https://ourairports.com/countries/IR/
+IR-0113,بالگردگاه بیمارستان میلاد,Milad Hospital Heliport,تهران,تهران,heliport,,,35.745993,51.380311,https://ourairports.com/countries/IR/
+IR-0114,بالگردگاه الهیه,Elahiyeh Heliport,تهران,تهران,heliport,,,35.788342,51.428875,https://ourairports.com/countries/IR/
+IR-0115,بالگردگاه اورژانس شرق تهران,Tehran East Emergency Heliport,تهران,تهران,heliport,,,35.731478,51.638816,https://ourairports.com/countries/IR/
+IR-0237,بالگردگاه اورژانس هوایی تهران,Tehran Air Emergency Heliport,تهران,تهران,heliport,,,35.53768,51.49819,https://ourairports.com/countries/IR/
+IR-0238,بالگردگاه تقی‌آباد,Taqi Abad Heliport,تهران,تهران,heliport,,,35.5796,51.46216,https://ourairports.com/countries/IR/
+IR-0140,بالگردگاه Tol-e Gorosne,Reg Sefid Oil Facility Heliport,Tol-e Gorosne,خوزستان,heliport,,,30.29831,50.09888,https://ourairports.com/countries/IR/
+IR-0096,بالگردگاه ورامین,15 Khordad Varamin Hospital Heliport,ورامین,تهران,heliport,,,35.368149,51.61694,https://ourairports.com/countries/IR/
+IR-0145,فرودگاه قدیمی یاسوج,Former Yasuj Airport,یاسوج,کهگیلویه و بویراحمد,closed,,,30.64278,51.58891,https://ourairports.com/countries/IR/
+IR-0079,بالگردگاه یزد,Shohadaye Kargar Hospital Heliport,یزد,یزد,heliport,,,31.86773,54.39786,https://ourairports.com/countries/IR/
+IR-0247,بالگردگاه زابل,Amir Al Momenin Ali Hospital Heliport,زابل,سیستان و بلوچستان,heliport,,,30.98734,61.48689,https://ourairports.com/countries/IR/
+IR-0248,بالگردگاه زابل,Valiasr Military Training Center Heliport,زابل,سیستان و بلوچستان,heliport,,,31.0422,61.50755,https://ourairports.com/countries/IR/
+IR-0159,بالگردگاه Zafarghand,Zafarghand Compressor Station Heliport,Zafarghand,اصفهان,heliport,,,33.20162,52.45951,https://ourairports.com/countries/IR/
+IR-0246,بالگردگاه زاهدان,Imam Ali Hospital Zahedan Heliport,زاهدان,سیستان و بلوچستان,heliport,,,29.44075,60.8521,https://ourairports.com/countries/IR/
+IR-0075,بالگردگاه زرند,Imam Ali Hospital Heliport,زرند,کرمان,heliport,,,30.80895,56.54502,https://ourairports.com/countries/IR/
