@@ -1,21 +1,21 @@
 <!doctype html>
-<html lang="fa" dir="rtl"><head>
+<html lang="en" dir="ltr"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f7fb"><title>اطلس آسمان ایران | Iran Airspace Atlas</title>
+<meta name="theme-color" content="#f5f7fb"><title>Iran Airspace Atlas | اطلس آسمان ایران</title>
 <link rel="stylesheet" href="assets/leaflet-a78371028241.css">
 <link rel="stylesheet" href="assets/style-8614ba8cc293.css">
 
-<meta name="description" content="اطلس تعاملی فرودگاه‌ها، تصاویر ماهواره‌ای و تغییرات پروازها در یک دورهٔ ۴۰ روزه.">
+<meta name="description" content="An interactive 40-day atlas of airports, satellite imagery and regional flight disruptions.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 40 40%27%3E%3Crect width=%2740%27 height=%2740%27 rx=%2711%27 fill=%27%23eaf0fc%27/%3E%3Cpath d=%27M8 24l10-7V7h4v10l10 7v3l-10-3v7l3 2v2l-5-1-5 1v-2l3-2v-7-0l-10 3z%27 fill=%27%23365ec9%27/%3E%3C/svg%3E">
-<script defer src="assets/boot-c496a2aac1f0.js"></script>
+<script defer src="assets/boot-0d34e66704ac.js"></script>
 <script defer src="assets/leaflet-db49d009c841.js"></script>
 <script defer src="assets/data-4a0706fc9aeb.js"></script>
-<script defer src="assets/app-bf743fe08ad4.js"></script>
+<script defer src="assets/app-d864ad9d84f6.js"></script>
 </head><body>
-<header><div class="wrap" id="nav"><a class="brand" href="#overview">اطلس آسمان ایران</a></div></header>
+<header><div class="wrap" id="nav"><a class="brand" href="#overview">Iran Airspace Atlas</a></div></header>
 <main class="wrap">
-<div id="overview"><div id="intro"><div class="heroCopy"><div class="heroKicker">فرودگاه‌ها · پروازها · شواهد</div><h1>۴۰ روز<br><span>روایت آسمان ایران</span></h1><p>از نخستین گزارش‌های حمله تا آتش‌بس؛ ببینید چه اتفاقی برای فرودگاه‌ها افتاد، پروازها چطور تغییر کردند و بازگشت آن‌ها به چه وابسته است.</p><div class="heroActions"><button disabled data-act="heroShow" class="heroPrimary">شروع ارائهٔ ۴۰روزه</button><a class="heroSecondary" href="#atlas">خودم بررسی می‌کنم</a></div><div class="heroPeriod"><bdi>۹ اسفند ۱۴۰۴ — ۱۹ فروردین ۱۴۰۵</bdi><span>مرور تاریخی · فارسی / English</span></div></div><aside class="heroNotebook" aria-label="راهنمای شروع پژوهش"><div class="notebookTop"><span dir="ltr">IRAN AIRSPACE ATLAS</span><b>دفتر پژوهش</b></div><div class="notebookTitle"><small>سه پرسش، یک روایت</small><h2>از اینجا شروع کنید</h2></div><div class="notebookChapters"><a href="#atlas"><span class="chapterIcon"></span><div><b>کجا و چه روزی؟</b><small>رویدادها، عکس‌ها و منابع روی نقشه</small></div><span class="chapterArrow"></span></a><a href="#airspace"><span class="chapterIcon"></span><div><b>پروازها چه تغییری کردند؟</b><small>روند روزانه و مقایسه با سال‌های قبل</small></div><span class="chapterArrow"></span></a><a href="#sources"><span class="chapterIcon"></span><div><b>بعد از جنگ چه می‌شود؟</b><small>پیامدها، موانع بازگشت و حدود شواهد</small></div><span class="chapterArrow"></span></a></div><div class="notebookFacts"><div><b>۴۰</b><small>روز در خط زمان</small></div><div><b>۳۵۲</b><small>محل قابل جست‌وجو</small></div><div><b>۳۷</b><small>گزارش منتخب</small></div></div><a class="notebookCoverage" href="#coverage"><i></i><span>آمار پرواز برای ۳۸ روز از ۴۰ روز موجود است</span></a></aside></div><div id="findings"></div></div>
-<p id="bootStatus" role="status">در حال آماده‌سازی نقشه و داده‌ها…</p>
+<div id="overview"><div id="intro"><div class="heroCopy"><div class="heroKicker">AIRPORTS · FLIGHTS · EVIDENCE</div><h1>40 days<br><span>of Iran’s skies</span></h1><p>From the first strike reports to the ceasefire: explore what happened to airports, how flights changed and what recovery depends on.</p><div class="heroActions"><button disabled data-act="heroShow" class="heroPrimary">Start the 40-day presentation</button><a class="heroSecondary" href="#atlas">Explore at my own pace</a></div><div class="heroPeriod"><bdi>28 FEB — 8 APR 2026</bdi><span>HISTORICAL REVIEW · فارسی / ENGLISH</span></div></div><aside class="heroNotebook" aria-label="Research starting points"><div class="notebookTop"><span dir="ltr">IRAN AIRSPACE ATLAS</span><b>RESEARCH NOTES</b></div><div class="notebookTitle"><small>THREE QUESTIONS, ONE STORY</small><h2>Start with the story</h2></div><div class="notebookChapters"><a href="#atlas"><span class="chapterIcon"></span><div><b>Where and when?</b><small>Dated reports, images and sources on the map</small></div><span class="chapterArrow"></span></a><a href="#airspace"><span class="chapterIcon"></span><div><b>How did flights change?</b><small>Daily trends and comparisons with earlier years</small></div><span class="chapterArrow"></span></a><a href="#sources"><span class="chapterIcon"></span><div><b>What comes after the conflict?</b><small>Effects, recovery challenges and evidence limits</small></div><span class="chapterArrow"></span></a></div><div class="notebookFacts"><div><b>40</b><small>days on the timeline</small></div><div><b>352</b><small>searchable sites</small></div><div><b>37</b><small>selected reports</small></div></div><a class="notebookCoverage" href="#coverage"><i></i><span>Flight figures cover 38 of the 40 days</span></a></aside></div><div id="findings"></div></div>
+<p id="bootStatus" role="status">Preparing the map and data…</p>
 <details id="projectGoal"></details>
 <section id="atlas">
 <div id="guide"></div>
