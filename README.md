@@ -15,3 +15,6 @@ The CSV files provide daily aviation data and selected airport, imagery, fleet a
 Map display uses Leaflet. Overview boundaries use Natural Earth via world-atlas. The font is Vazirmatn. Their license texts are included in `licenses/`.
 
 Contains modified Copernicus Sentinel data (2026), rendered through Microsoft Planetary Computer. Landsat imagery courtesy of the U.S. Geological Survey. Esri World Imagery and external media retain their respective credits in the application. External links do not grant redistribution rights to their content.
+
+## Interface design
+A light editorial design with a restrained blue palette, clear typography and responsive presentation controls. The overview map is drawn from the Natural Earth boundaries already bundled with the project.
