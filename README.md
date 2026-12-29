@@ -5,7 +5,7 @@
 فایل `index.html` را در مرورگر باز کنید. نیازی به نصب یا ساخت پروژه نیست. داده‌ها، کد و کتابخانهٔ Leaflet در پوشهٔ پروژه هستند. لایهٔ ماهواره‌ای و پیش‌نمایش‌های رسانه‌ها به اینترنت و دسترسی به وب‌سایت ناشران نیاز دارند. برای ارائهٔ تک‌فایلی از `airspace-atlas.html` استفاده کنید.
 
 - زبان آغازین سایت انگلیسی است. دکمهٔ «فارسی» در بالای صفحه زبان و جهت نمایش را تغییر می‌دهد و با English می‌توان برگشت.
-- روی یکی از ۴۰ روز بزنید یا پخش را شروع کنید. هر روز ۵ ثانیه نمایش داده می‌شود. رنگ نارنجی برای رویداد روز انتخابی و سبز برای گزارش‌های پیشین است. آمار پروازها مربوط به منطقه است.
+- روی یکی از ۴۰ روز بزنید یا پخش را شروع کنید. پخش اصلی هر روز را ۵ ثانیه و حالت ارائه به‌طور پیش‌فرض ۲۰ ثانیه نمایش می‌دهد. رنگ نارنجی برای رویداد روز انتخابی و سبز برای گزارش‌های پیشین است. آمار پروازها مربوط به منطقه است.
 - دکمهٔ جست‌وجو فهرست را با امکان مرتب‌سازی و جست‌وجوی دوزبانه باز می‌کند. روی فرودگاه یا کد آن در جدول رویدادها بزنید تا پنجرهٔ نقشه باز شود.
 - روی تصاویر برای بزرگ‌نمایی بزنید. برای دیدن سه قاب از هر یک از ۱۸ محل توقف مهرآباد از فهرست بالای گالری استفاده کنید. در موبایل قاب‌ها را افقی ورق بزنید.
 - از دکمهٔ دانلود جدول استفاده کنید یا فایل‌های `days-fa.csv` و `days-en.csv` را باز کنید.
@@ -21,7 +21,7 @@
 
 ## Files and methods
 
-Open `index.html` and choose English. No build is required. Leaflet and data are local. Map tiles and publisher images require an internet connection. The map shows historical reports over a general Esri basemap. Its pixels do not change with the timeline. Do not use the project for navigation.
+Open `index.html`. English is the default; the language button switches to Persian. No build is required. Leaflet and data are local. Map tiles and publisher images require an internet connection. The map shows historical reports over a general Esri basemap. Its pixels do not change with the timeline. Do not use the project for navigation.
 
 - `data.json` contains 352 OurAirports records, 40 calendar rows, bilingual event summaries, image references, notice summaries and source links. In event records the date follows the evidence category. A report, image or announcement may postdate an incident. The map groups adjacent bases with associated airfields.
 - `data.js` mirrors the JSON in `window.PROJECT_DATA` so local files work without a fetch request. Keep these files synchronized after editing.
@@ -125,6 +125,15 @@ Contains modified Copernicus Sentinel data (2026), rendered via Microsoft Planet
 The prior-year bars use the same geography and official-cancellation measure for March 2024 and March 2025. The 2024 value is the March comparison in the April report, page 15; March 2025 is on page 21 of the March report. Both charts were visually checked. The 2026 airport-departure series and the year-on-year carrier comparison have separate scopes. The Reuters 8 April dispatch is linked to its 9 April republication, with the dates labelled explicitly.
 
 بخش پیامدها، چالش‌های بازگشت و وضعیت شواهد دوزبانه تکمیل شده است. `annual-comparison.csv`، `aviation-context.csv`، `research-coverage.csv` و `recovery-analysis.csv` داده‌ها و منابع تکمیلی را در اختیار می‌گذارند. جمع‌بندی بازسازی تحلیل پروژه است و برآورد قطعی هزینه یا مدت بازسازی نیست. نبود مدرک شناسایی شرکت در مشهد، به معنی نبودن هواپیماهای ایران‌ایرتور نیست.
+
+## Historical patterns and accuracy review — 29 December 2026
+The Patterns chapter separates 37 calendar rows into 36 strike-related reports and one civil-aviation proposal. Its default view uses reported occurrence intervals, not publication dates. Possible duplicate reports are conservatively merged into site-and-time groups. These groups are not an independently verified attack census. A stricter view removes party-only claims; the raw-row view exposes sensitivity to duplicate reporting and date semantics. A separate checkbox limits the analysis to sources rechecked in this pass.
+
+Eleven references received focused checks: nine direct texts and two indexed search texts. Retained rows are identified individually; the entire source library was not revalidated. A source recheck does not verify every statement in that source. The Qeshm entry now names the reported fuel-tank hit while retaining its unverified OSINT attribution. Government-aircraft reporting, overnight Mehrabad imagery, and 6–7 April reporting preserve intervals and possible overlap. Khoy's airport location remains unresolved.
+
+Static ten-day bins are display windows, not inferred campaign phases. Facility labels overlap. Individual operator attribution is distinct from the joint campaign label. No route, future target, intent or fixed strike sequence is inferred from the charts. Regional flight disruption and airport reports have different geographic and measurement scopes; their co-occurrence is not a causal estimate.
+
+`pattern-evidence.csv` exports all 37 reviewed row classifications with dates, overlap groups, source links and attribution. The Patterns download button exports the current filtered view, including its scope. No aircraft loss total is inferred from overlapping reports.
 
 ## Web loading
 The web release uses separate content-addressed scripts, fonts and satellite images. Heavy sections and basemap imagery load as needed. The downloadable standalone HTML remains available separately for offline comparison imagery.
