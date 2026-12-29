@@ -18,3 +18,6 @@ Contains modified Copernicus Sentinel data (2026), rendered through Microsoft Pl
 
 ## Interface design
 A light editorial design with a restrained blue palette, clear typography and responsive presentation controls. The overview map is drawn from the Natural Earth boundaries already bundled with the project.
+
+## Web loading
+The web release uses separate content-addressed scripts, fonts and satellite images. Heavy sections and basemap imagery load as needed. The downloadable standalone HTML remains available separately for offline comparison imagery.
